@@ -1,0 +1,12 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+
+# macOS
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp

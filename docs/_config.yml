@@ -46,6 +46,7 @@ mermaid:
 # Plugins
 plugins:
   - jekyll-seo-tag
+  - jekyll-remote-theme
 
 # Defaults
 defaults:

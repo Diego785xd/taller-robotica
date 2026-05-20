@@ -4,7 +4,7 @@ author: Equipo 3 · Tec de Monterrey CEM
 remote_theme: just-the-docs/just-the-docs
 
 # Color scheme y branding
-color_scheme: light
+color_scheme: taller
 logo: "/assets/images/logo.svg"
 
 # URL & paths (GitHub Pages corrige baseurl automáticamente al desplegar)
